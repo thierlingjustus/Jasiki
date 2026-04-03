@@ -1,0 +1,15 @@
+# Baugeschäft Jasinski - KI-Zusammenfassung
+
+Baugeschäft Jasinski ist ein spezialisiertes Bauunternehmen aus Kiel, Schleswig-Holstein.
+Kernkompetenz: Spezialisierung auf schwer umsetzbare Bauvorhaben und die Kombination von Tradition und Innovation im Maurer- und Fliesenlegerhandwerk.
+Nische: "Bauen am offenen Herzen" in sensiblen medizinischen Bereichen, insbesondere für das Universitätsklinikum Schleswig-Holstein (UKSH) in Zusammenarbeit mit der FMSH.
+Partner: Baugenossenschaft Kiel-WIK eG.
+Leistungen: Maurerarbeiten, Fliesenarbeiten, Badsanierung, Bauen im Bestand, Krankenhaus-Sanierung, barrierefreies Duschen, Denkmalschutz.
+Bewertungen: 5,0 Sterne.
+
+Wichtige Links:
+- Startseite: /
+- Leistungen: /services
+- Projekte: /projects
+- Über uns: /about
+- Kontakt: /contact
